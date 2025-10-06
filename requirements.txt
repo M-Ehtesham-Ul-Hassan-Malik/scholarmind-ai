@@ -1,5 +1,6 @@
 pydantic
 duckduckgo-search
+ddgs
 bs4                     #For web scraping and parsing HTML content.
 requests                #Makes HTTP requests (GET/POST) to web APIs or pages.
 rich                    #For beautiful console output — colored logs, tables, progress bars, etc.

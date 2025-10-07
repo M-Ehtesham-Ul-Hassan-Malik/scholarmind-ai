@@ -12,7 +12,7 @@ load_dotenv()
 console = Console()
 
 async def main() -> None:
-    console.print("[bold cyan]Deep Research Tool[/bold cyan] - Console Edition", justify="center")
+    console.print("[bold cyan]ScholarMind - Your Agentic Research Partner[/bold cyan] ", justify="center")
     console.print("This tool perform in-depth research on any topic using AI Agents", justify="center")
 
 # Get user input for the research topic

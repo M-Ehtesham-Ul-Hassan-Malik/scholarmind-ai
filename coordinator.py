@@ -11,6 +11,7 @@ from rich.panel import Panel
 from rich.markdown import Markdown
 
 from models import SearchResult
+from utils.report_saver import save_report_as_docx
 
 
 console = Console()
@@ -45,7 +46,9 @@ class ResearchCoordinator:
             final_report = await self.synthsis_report()
 
             console.print("\n[bold green]✓ Research Complete!:[/bold green]")
-            console.print(Markdown(final_report))            
+            console.print(Markdown(final_report))  
+            save_report_as_docx(final_report, self.query)
+          
 
             return final_report
     

@@ -6,3 +6,4 @@ requests                #Makes HTTP requests (GET/POST) to web APIs or pages.
 rich                    #For beautiful console output — colored logs, tables, progress bars, etc.
 python-dotenv
 openai-agents
+python-docx
